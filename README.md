@@ -109,8 +109,10 @@ Router0# show ip route
 Router1# show ip route
 ```
 ## 📤 OUTPUT
----
-<img width="841" height="1013" alt="image" src="https://github.com/user-attachments/assets/54e37780-24ab-404b-bcdf-566a194afcb9" />
+---<img width="754" height="452" alt="image" src="https://github.com/user-attachments/assets/73583376-a3c7-4cb3-9cb3-0782cdbb79a1" />
+<img width="753" height="404" alt="image" src="https://github.com/user-attachments/assets/ab0c8493-1b2a-4b22-afd1-c64594b28fce" />
+<img width="590" height="444" alt="image" src="https://github.com/user-attachments/assets/3cf05aa2-e4ca-4220-942d-dd14705963c5" />
+
 
 
 
